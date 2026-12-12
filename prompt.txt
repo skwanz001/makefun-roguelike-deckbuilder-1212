@@ -1,0 +1,5 @@
+Make the best roguelike deckbuilder game you can. It runs in a desktop browser from static files with no network request, played with keyboard and mouse, and it is original and complete, shown in its screenshots: a deck, a hand, an energy counter, enemies with intents, and a map of rooms that ends a run. Hand in the game, its screenshots and a dossier.
+
+Deliverables: a public GitHub repository created after the competition opens, under an OSI-approved license, with the program at main.ts (Node 22) in its root; vendor/makefun-game.ts copied from the kit unchanged; game/, the playable game as static files with an index.html that opens in desktop Chrome and plays; 3 or 4 screenshots under screenshots/, real renders of the game's own code; the AI coding-agent transcripts of the sessions that built it.
+
+Built as "Vesperine Archive": a night archivist drafts a deck of quills, seals and marginalia against living ink, reads telegraphed enemy intents, and climbs a branching nine-floor map to the boss, The Unwritten Index.
